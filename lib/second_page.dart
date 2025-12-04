@@ -287,7 +287,7 @@ class data_changing_class_2 extends State<_SecondPage>{
                            Row(
                              children: [
                                Container(
-                                   width: 320,
+                                   width: 380,
                                    height: 150,
                                    child:ClipRRect(
                                        borderRadius: BorderRadius.circular(4),
